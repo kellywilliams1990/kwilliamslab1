@@ -17,7 +17,7 @@ Welcome to my Texas A&M University GIS coursework repository. This repository co
 | Lab | Week 03 | [Lab 03](Labs/Week03/) |
 | Lab | Week 04 | [Lab 03 - HTML Resume](lab03/) |
 | Labs | Lab 05 | [Lab 05 - Leaflet Mapping](Labs/05/) |
-- [Lab 6 - Advanced JavaScript Mapping](Labs/06/)
+| Labs | Lab 06 | [Lab 06 - Advanced JavaScript Mapping](Labs/06/) |
 ## Projects
 
 [View Projects](Projects/)
