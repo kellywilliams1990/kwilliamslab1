@@ -17,11 +17,14 @@ This StoryMap explores three significant campus landmarks using interactive 3D G
 
 ## Screenshots
 
+### Texas A&M StoryMap
+![StoryMap](Texas%20A%26M%20Story%20Map.png)
+
 ### Kyle Field
-![Kyle Field](KyleField.png)
+![Kyle Field](kylefield.png)
 
 ### Academic Building
-![Academic Building](AcademicBuilding.png)
+![Academic Building](academicbuilding.png)
 
 ### Memorial Student Center
-![Memorial Student Center](MemorialStudentCenter.png)
+![Memorial Student Center](memorial.png)
