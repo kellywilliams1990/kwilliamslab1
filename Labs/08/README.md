@@ -1,4 +1,4 @@
-# Lab 8: ArcGIS StoryMaps with 3D Layers
+# Lab 7: ArcGIS StoryMaps with 3D Layers
 
 Kelly Williams
 
