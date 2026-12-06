@@ -20,4 +20,4 @@ The dashboard displays snow removal complaint locations, total complaints, compl
 
 [Highcharts HTML File](HighCharts.html)
 
-![Highcharts Chart](highchart.png)
+![Highcharts Chart](highcharts.png)
