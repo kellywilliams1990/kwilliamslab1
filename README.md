@@ -19,6 +19,7 @@ Welcome to my Texas A&M University GIS coursework repository. This repository co
 | Labs | Lab 05 | [Lab 05 - Leaflet Mapping](Labs/05/) |
 | Labs | Lab 06 | [Lab 06 - Advanced JavaScript Mapping](Labs/06/) |
 | Labs | Lab 07 | [Lab 07 - ArcGIS StoryMaps](Labs/07/) |
+| Labs | Lab 08 | [Lab 08 - Interactive Charts and Dashboard](lab/08/) |
 ## Projects
 
 [View Projects](Projects/)
